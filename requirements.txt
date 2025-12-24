@@ -1,0 +1,18 @@
+# Django и Django Rest Framework
+Django>=4.2.0,<5.0.0
+djangorestframework>=3.14.0
+django-cors-headers>=4.0.0
+
+# База данных
+psycopg2-binary>=2.9.0  # PostgreSQL адаптер
+# SQLite встроен в Python, не требует установки
+
+# Утилиты для разработки
+python-decouple>=3.8  # Управление переменными окружения
+django-environ>=0.11.0  # Альтернатива для работы с .env
+
+# Дополнительные инструменты
+Pillow>=10.0.0  # Для работы с изображениями
+django-filter>=23.0  # Фильтрация в DRF
+
+
